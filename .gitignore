@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+
+# Cấu hình cục bộ, bí mật
+config.json
+.env
+*.pem
+*.key
+
+# Log và file upload khi chạy
+logs/
+*.log
+uploads/
+*.part
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
