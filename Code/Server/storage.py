@@ -1,4 +1,4 @@
-"""Lưu trữ và kiểm tra file upload phía Server (UDM_10) - Tuần 1.
+"""Lưu trữ và kiểm tra file upload phía Server (UDM_10) - Tuần 1
 
 Cách dùng trong server.py:
 
